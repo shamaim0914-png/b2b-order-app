@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: b2b-order-backend
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: JWT_SECRET
+        generateValue: true
+      - key: ADMIN_KEY
+        generateValue: true
+      - key: CAFE24_MALL_ID
+        value: ""
+      - key: CAFE24_CLIENT_ID
+        value: ""
+      - key: CAFE24_CLIENT_SECRET
+        value: ""
+      - key: CAFE24_REDIRECT_URI
+        value: ""
+      - key: CAFE24_WHOLESALE_GRADE_CODE
+        value: "A0002"

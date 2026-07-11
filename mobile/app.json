@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "도매 주문 앱",
+    "slug": "b2b-order-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#0f1420"
+    },
+    "ios": { "supportsTablet": true },
+    "android": {
+      "adaptiveIcon": { "backgroundColor": "#0f1420" }
+    }
+  }
+}
