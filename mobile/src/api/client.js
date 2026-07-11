@@ -1,8 +1,6 @@
 import AsyncStorage from "@react-native-async-storage/async-storage";
 
-// 개발 중에는 컴퓨터의 로컬 IP로 바꿔서 사용하세요 (예: http://192.168.0.10:4000)
-// 실기기에서 테스트할 때는 localhost가 기기 자신을 가리키므로 반드시 PC의 IP로 교체해야 합니다.
-export const API_BASE_URL = "http://localhost:4000";
+export const API_BASE_URL = "https://b2b-order-backend-ippz.onrender.com";
 
 async function request(path, { method = "GET", body, auth = true } = {}) {
   const headers = { "Content-Type": "application/json" };
